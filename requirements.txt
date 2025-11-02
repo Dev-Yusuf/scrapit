@@ -1,0 +1,13 @@
+# Core scraping libraries
+selenium
+webdriver-manager
+beautifulsoup4
+pandas
+lxml
+
+# Stealth scraping
+undetected-chromedriver
+
+# Project utilities
+python-dotenv
+pydantic
